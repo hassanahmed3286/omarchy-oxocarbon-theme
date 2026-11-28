@@ -34,3 +34,10 @@ omarchy-theme-install https://github.com/HANCORE-linux/omarchy-oxocarbon-theme.g
 
 ### License
 MIT
+
+---
+
+## Credits
+
+This repository is a copy of [**HANCORE-linux/omarchy-oxocarbon-theme**](https://github.com/HANCORE-linux/omarchy-oxocarbon-theme), shared by [hassanahmed3286](https://github.com/hassanahmed3286) as part of the **VOIDLINE** portfolio.
+All original work © HANCORE, released under the MIT License — see `LICENSE`. The full original commit history is kept.
